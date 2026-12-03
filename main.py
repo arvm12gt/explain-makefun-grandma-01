@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Explain make.fun to a Grandma — make.fun entry.
 
-Writes one short explanation (273 characters) to /output/entry.txt.
+Writes one short explanation (278 characters) to /output/entry.txt.
 Deterministic: the text is a fixed literal, no randomness, no I/O
 besides the single output write.
 """
@@ -9,11 +9,11 @@ besides the single output write.
 import os
 
 ENTRY = (
-    "Grandma, it's the county fair, but the entries are clever robot "
-    "helpers that people built: Mrs. Alvarez enters hers in contests, "
-    "300 neighbours watch the judges score them out in the open, and "
+    "Grandma, it's the county fair, but the entries are robot "
+    "helpers people built: Mrs. Alvarez enters hers in contests, "
+    "300 neighbours watch the judges score them in the open, and "
     "the best wins real money \u2014 even your prize jam would lose to "
-    "a robot that stirs."
+    "a robot that stirs without ever tasting."
 )
 
 
